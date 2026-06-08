@@ -24,7 +24,7 @@ MainWindow::MainWindow(QWidget* parent, bool calibrateMode)
         calibrateMode_ ? "Face Access Control - CALIBRATION MODE" : "Face Access Control System");
     setMinimumSize(1100, 620);
 
-    camera_ = std::make_unique<Camera>(0, 640, 480);
+    camera_ = std::make_unique<Camera>(0);
     camera_->setHorizontalFlip(true);
 
     FaceDetector::Config detCfg;
