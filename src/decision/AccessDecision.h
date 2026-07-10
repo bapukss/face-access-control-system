@@ -23,7 +23,7 @@ struct AccessResult {
 class AccessDecision {
 public:
     struct Config {
-        float acceptThreshold{0.50f};
+        float acceptThreshold{0.70f};
         float rejectThreshold{0.30f};
     };
 

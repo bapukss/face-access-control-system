@@ -176,7 +176,7 @@ QWidget* MainWindow::buildRightPanel() {
     acceptSpin_->setRange(0.0, 1.0);
     acceptSpin_->setSingleStep(0.01);
     acceptSpin_->setDecimals(2);
-    acceptSpin_->setValue(0.50);
+    acceptSpin_->setValue(0.70);
     acceptSpin_->setToolTip("Similarity >= this value → ACCESS GRANTED");
     threshLayout->addRow("Accept threshold:", acceptSpin_);
 
